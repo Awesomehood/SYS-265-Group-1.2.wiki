@@ -4,7 +4,7 @@
 <tr><th>System</th><th>Decription</th><th>Notes</th></tr>
 </thead>
 <tbody>
-<tr><th>[[FW1]]</th><td>PFSense Firewall between<br/>SYS265-WAN and GROUP1.2-LAN</td><td>9,260,000</td></tr>
+<tr><th>[[FW1]]</th><td>PFSense Firewall between<br/>SYS265-WAN and GROUP1.2-LAN</td><td>WAN on 10.0.17.12<br/>LAN on 172.16.1.2</td></tr>
 <tr><th>[[Docker]]</th><td>Ubuntu 18.10 Cloud Server</td><td>8,840,000</td></tr>
 <tr><th>[[DHCP1]]</th><td>Centos 7</td><td>8,330,000</td></tr>
 <tr><th>[[DHCP2]]</th><td>Centos 7</td><td>7,910,000</td></tr>
