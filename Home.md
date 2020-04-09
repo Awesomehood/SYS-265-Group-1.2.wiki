@@ -5,18 +5,18 @@
 </thead>
 <tbody>
 <tr><th>[[FW1]]</th><td>PFSense Firewall between SYS265-WAN and GROUP1.2-LAN</td><td>9,260,000</td></tr>
-<tr><th>[[Docker]]</th><td>The Hangover II</td><td>8,840,000</td></tr>
-<tr><th>[[DHCP1]]</th><td>Thor</td><td>8,330,000</td></tr>
-<tr><th>[[DHCP2]]</th><td>Source Code</td><td>7,910,000</td></tr>
-<tr><th>[[DC1]]</th><td>I Am Number Four</td><td>7,670,000</td></tr>
-<tr><th>[[DC2]]</th><td>Sucker Punch</td><td>7,200,000<br/>69 heh</td></tr>
-<tr><th>[[MGMT1]]</th><td>127 Hours</td><td>6,910,000</td></tr>
-<tr><th>[[W1]]</th><td>Rango</td><td>6,480,000</td></tr>
-<tr><th>[[W2]]</th><td>The King’s Speech</td><td>6,250,000</td></tr>
-<tr><th>[[MGMT2]]</th><td>The King’s Speech</td><td>6,250,000</td></tr>
-<tr><th>[[DFS1]]</th><td>The King’s Speech</td><td>6,250,000</td></tr>
-<tr><th>[[DFS2]]</th><td>The King’s Speech</td><td>6,250,000</td></tr>
-<tr><th>[[Util]]</th><td>Harry Potter and the Deathly Hallows Part 2</td><td>6,030,000</td></tr>
+<tr><th>[[Docker]]</th><td>Ubuntu 18.10 Cloud Server</td><td>8,840,000</td></tr>
+<tr><th>[[DHCP1]]</th><td>Centos 7</td><td>8,330,000</td></tr>
+<tr><th>[[DHCP2]]</th><td>Centos 7</td><td>7,910,000</td></tr>
+<tr><th>[[DC1]]</th><td>Server 2019 Core</td><td>7,670,000</td></tr>
+<tr><th>[[DC2]]</th><td>Server 2019 Core</td><td>7,200,000<br/>69 heh</td></tr>
+<tr><th>[[MGMT1]]</th><td>Server 2019 GUI</td><td>6,910,000</td></tr>
+<tr><th>[[W1]]</th><td>Windows 10</td><td>6,480,000</td></tr>
+<tr><th>[[W2]]</th><td>Windows 10</td><td>6,250,000</td></tr>
+<tr><th>[[MGMT2]]</th><td>Ubuntu 18 Cloud Server</td><td>6,250,000</td></tr>
+<tr><th>[[DFS1]]</th><td>Server 2019 Core</td><td>6,250,000</td></tr>
+<tr><th>[[DFS2]]</th><td>Server 2019 Core</td><td>6,250,000</td></tr>
+<tr><th>[[Util]]</th><td>CentOS 7</td><td>6,030,000</td></tr>
 </tbody>
 </table>
 
