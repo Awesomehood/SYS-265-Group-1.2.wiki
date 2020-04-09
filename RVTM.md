@@ -4,7 +4,7 @@
 <tr><th>Requirement/POC</th><th>Test</th><th>Expected Results</th><th>Actual Results</th><th>Pass/Fail</th></tr>
 </thead>
 <tbody>
-<tr><th>1. Hayley Froio<br/>Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.</th><td>Detailed steps of how you will test this.</td><td>What a passing test should look like, & can include command output/screenshot<br/>- LAN on 172.16.1.2</td></tr>
+<tr><td>1. Hayley Froio<br/>Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.</td><td>Detailed steps of how you will test this.</td><td>What a passing test should look like, & can include command output/screenshot<br/>- LAN on 172.16.1.2</td></tr>
 <tr><th>[[Docker]]</th><td>Ubuntu 18.10 Cloud Server</td><td>- LAN on 172.16.1.2<br/>- Docker<br/>- Dockerized CMS</td></tr>
 <tr><th>[[DHCP1]]</th><td>Centos 7</td><td>- 172.16.1.10<br/>- Redundant DHCP<br/>- Controlled by Ansible via SSH/RSA Keys</td></tr>
 <tr><th>[[DHCP2]]</th><td>Centos 7</td><td>- 172.16.1.11<br/>- Redundant DHCP<br/>- Controlled by Ansible via SSH/RSA Keys</td></tr>
