@@ -4,7 +4,7 @@
 <tr><th>System</th><th>Decription</th><th>Notes</th></tr>
 </thead>
 <tfoot>
-<tr><th colspan="4">torrentfreak.com</th></tr>
+<tr><th colspan="4">put text here</th></tr>
 </tfoot>
 <tbody>
 <tr><th>[[FW1]]</th><td>1234</td><td>9,260,000</td></tr>
