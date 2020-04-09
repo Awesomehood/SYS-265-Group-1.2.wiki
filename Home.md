@@ -3,9 +3,6 @@
 <thead>
 <tr><th>System</th><th>Decription</th><th>Notes</th></tr>
 </thead>
-<tfoot>
-<tr><th colspan="4">put text here</th></tr>
-</tfoot>
 <tbody>
 <tr><th>[[FW1]]</th><td>1234</td><td>9,260,000</td></tr>
 <tr><th>[[Docker]]</th><td>The Hangover II</td><td>8,840,000</td></tr>
