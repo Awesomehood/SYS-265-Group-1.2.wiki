@@ -1,6 +1,6 @@
 * Configuration on the FW1 Machine
      * Before opening the VM, in settings, change network adapter 1 to WAN and network adapter 2 to the LAN connection
-     * Open the VM
+     * Power on and open the VM
      * The WAN interface should be named em0 (or vmx0) and the LAN interface should be named em1 (or vmx1)
      * Edit the WAN interface with the following inputs:
           * 2
