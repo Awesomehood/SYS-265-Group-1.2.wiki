@@ -24,3 +24,4 @@
 </table>
 
 make screenshots of all systems after adding them to correct network and before power on
+use ncli instead of nmtui for centos and ubuntu
