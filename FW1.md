@@ -6,7 +6,7 @@
           * 2
           * 1
           * n
-          * 10.0.17.15
+          * 10.0.17.12
                * This is a unique address that you will be given
           * 24
           * 10.0.17.2
@@ -16,7 +16,7 @@
      * Edit the LAN interface with the following inputs:
           * 2
           * 2
-          * 10.0.5.2
+          * 172.16.1.2
           * 24
           * ENTER
           * ENTER
