@@ -10,7 +10,7 @@
 <tr><th>[[DHCP2]]</th><td>Centos 7</td><td>- 172.16.1.11<br/>- Redundant DHCP<br/>- Controlled by Ansible via SSH/RSA Keys</td></tr>
 <tr><th>[[DC1]]</th><td>Server 2019 Core</td><td>- Redundant ADDS and DNS Services<br/>- 172.16.1.12</td></tr>
 <tr><th>[[DC2]]</th><td>Server 2019 Core</td><td>- Redundant ADDS and DNS Services<br/>- 172.16.1.13</td></tr>
-<tr><th>[[MGMT1]]</th><td>Server 2019 GUI</td><td>6,910,000</td></tr>
+<tr><th>[[MGMT1]]</th><td>Server 2019 GUI</td><td>- 172.16.1.14</td></tr>
 <tr><th>[[W1]]</th><td>Windows 10</td><td>6,480,000</td></tr>
 <tr><th>[[W2]]</th><td>Windows 10</td><td>6,250,000</td></tr>
 <tr><th>[[MGMT2]]</th><td>Ubuntu 18 Cloud Server</td><td>6,250,000</td></tr>
