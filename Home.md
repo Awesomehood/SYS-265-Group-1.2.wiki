@@ -23,5 +23,5 @@
 </tbody>
 </table>
 
-make screenshots of all systems after adding them to correct network and before power on
+make screenshots of all systems after milestone 1
 use ncli instead of nmtui for centos and ubuntu
