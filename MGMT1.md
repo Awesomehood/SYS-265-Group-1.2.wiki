@@ -11,7 +11,11 @@
           * Hostname should be mgmt1-final
           * Computer should auto-restart
 * Domain Join
-     * In mgmt01's command line, **after configuring ad1**, enter "netdom join mgmt1-test /domain:test.local"
+     * In powershell with admin priveleges, **after configuring ad1 and adding mgmt1 to the domain on it**, enter "add-computer –domainname "final.local" -restart"
           * Computer should auto-restart again, be sure to log back in through the domain (@hayley.local)
      * Under Manages -> Add Roles and Features -> Features -> Remote Server Administration, select File Services Tools, DNS Server Tools, DHCP Server Tools, and AD DS and AD LDS Tools (may restart afterwards)
+     * Enter the command `Install-WindowsFeature RSAT-AD-Tools`
+     * Enter the command `Install-WindowsFeature RSAT-DHCP`
+     * Enter the command `Install-WindowsFeature RSAT-DNS-Server`
+     * Enter the command `Install-WindowsFeature RSAT-File-Services`
      * Under the Server Manager Dashboard, add ad01 to the list of managed servers (listed as Step 3)
