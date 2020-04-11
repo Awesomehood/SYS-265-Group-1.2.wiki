@@ -23,7 +23,6 @@
 * Installing AD on Server Core
      * On the regular command line, enter the command `powershell` to invoke PowerShell
      * Enter the command `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
-#Delete?     * Enter the command `Install-WindowsFeature -Name DNS -IncludeManagementTools`
      * Enter the command `Install-ADDSForest -DomainName final.local
           * go with the defaults for the install prompts
           * Enter the password when requested
