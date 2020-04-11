@@ -13,7 +13,8 @@
 * Domain Join
      * In powershell with admin priveleges, **after configuring ad1 and adding mgmt1 to the domain on it**, enter "add-computer –domainname "final.local" -restart"
           * Computer should auto-restart again, be sure to log back in through the domain (@hayley.local)
-     * Under Manages -> Add Roles and Features -> Features -> Remote Server Administration, select File Services Tools, DNS Server Tools, DHCP Server Tools, and AD DS and AD LDS Tools (may restart afterwards)
+* How to manage dc1 through Server 2019 GUI
+open powershell
      * Enter the command `Install-WindowsFeature RSAT-AD-Tools`
      * Enter the command `Install-WindowsFeature RSAT-DHCP`
      * Enter the command `Install-WindowsFeature RSAT-DNS-Server`
