@@ -29,6 +29,12 @@
           * Enter the password when requested
           * When asked to continue, enter `y`
      * The system will reboot
+Forward Lookup Zones
+Add-DnsServerResourceRecordA -Name 'client1' -ZoneName 'test.local' -IPv4Address 172.16.1.100
+
+Reverse Lookup Zones
+Add-DnsServerPrimaryZone -NetworkID “NetworkIDHere” -ReplicationScope “ReplciationScopeHere”
+
 * Adding Computers to the Domain
      * For each computer, on the regular command line, enter `net computer \\computer-hostname /add`
           * Be sure to do this with every computer on your network
