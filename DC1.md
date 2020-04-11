@@ -35,13 +35,16 @@ Add-DnsServerResourceRecordA -Name 'w1-test' -ZoneName 'test.local' -IPv4Address
 
 Reverse Lookup Zones
 Add-DnsServerPrimaryZone -NetworkID “172.16.1.0/24” -ReplicationScope “Domain”
-Add-DnsServerResourceRecordPTR -PtrDomainName "1.16.172.in-addr.arpa" -Name 'w1test' -ZoneName 'test.local'
-          * Be sure to do this with every computer on your network, the only difference being the `-Name`
+Add-DnsServerResourceRecordPTR -PtrDomainName "1.16.172.in-addr.arpa" -Name '172.16.1.100' -ZoneName 'final.local'
+          * Be sure to do this with every computer on your network, including the one you are on now, the only difference being the `-Name`
 
 * Adding Computers to the Domain
      * For each computer, on the regular command line, enter `net computer \\computer-hostname /add`
           * Be sure to do this with every computer on your network
      * For instance, if you wanted to add the computer named w1-final, you would enter `net computer \\w1-final /add`
 * Adding Domain Users
-New-ADUser -Name kent -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount
-ADD-ADGroupMember
+New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount
+* You will be asked to input the desired password after entering this command
+`ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm`
+1. final.project
+2. final.project-adm (administrators and domain admins)
