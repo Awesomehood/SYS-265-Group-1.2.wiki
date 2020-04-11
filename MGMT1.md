@@ -13,10 +13,10 @@
 * Domain Join
      * In powershell with admin priveleges, **after configuring ad1 and adding mgmt1 to the domain on it**, enter "add-computer –domainname "final.local" -restart"
           * Computer should auto-restart again, be sure to log back in through the domain (@hayley.local)
-* How to manage dc1 through Server 2019 GUI
+* How to manage dc1/2 through Server 2019 GUI
 open powershell
      * Enter the command `Install-WindowsFeature RSAT-AD-Tools`
      * Enter the command `Install-WindowsFeature RSAT-DHCP`
      * Enter the command `Install-WindowsFeature RSAT-DNS-Server`
      * Enter the command `Install-WindowsFeature RSAT-File-Services`
-     * Under the Server Manager Dashboard, add ad01 to the list of managed servers (listed as Step 3)
+     * Under the Server Manager Dashboard, add dc1 and dc2 to the list of managed servers (listed as Step 3)
