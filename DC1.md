@@ -21,12 +21,18 @@
           * dc1-final
           * Select "yes" when asked to restart to save these configs
 * Installing AD on Server Core
-     * On AD01, enter the command "powershell" to invoke powershell
-     * Enter the command "Install-WindowsFeature AD-Domain-Services -IncludeManagementTools"
-     * Enter the command "Install-ADDSForest -DomainName final.local"
+     * On the regular command line, enter the command `powershell` to invoke PowerShell
+     * Enter the command `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+     * Enter the command `Install-WindowsFeature -Name DNS -IncludeManagementTools`
+     * Enter the command `Install-ADDSForest -DomainName final.local`
           * go with the defaults for the install prompts
+          * Enter the password when requested
+          * When asked to continue, enter `y`
      * The system will reboot
-     * In the regular command line, enter "net computer \\w1-final /add"
+* Adding Computers to the Domain
+     * For each computer, on the regular command line, enter `net computer \\computer-hostname /add`
+          * Be sure to do this with every computer on your network
+     * For instance, if you wanted to add the computer named w1-final, you would enter `net computer \\w1-final /add`
 * Adding Domain Users
 New-ADUser -Name kent -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount
 ADD-ADGroupMember
