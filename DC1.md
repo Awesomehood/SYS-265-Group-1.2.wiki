@@ -30,10 +30,11 @@
           * When asked to continue, enter `y`
      * The system will reboot
 Forward Lookup Zones
-Add-DnsServerResourceRecordA -Name 'client1' -ZoneName 'test.local' -IPv4Address 172.16.1.100
+Add-DnsServerResourceRecordA -Name 'w1-test' -ZoneName 'test.local' -IPv4Address 172.16.1.100
 
 Reverse Lookup Zones
-Add-DnsServerPrimaryZone -NetworkID “NetworkIDHere” -ReplicationScope “ReplciationScopeHere”
+Add-DnsServerPrimaryZone -NetworkID “172.16.1.0/24” -ReplicationScope “Domain”
+Add-DnsServerResourceRecordPTR -PtrDomainName "1.16.172.in-addr.arpa" -Name 'w1test' -ZoneName 'test.local'
 
 * Adding Computers to the Domain
      * For each computer, on the regular command line, enter `net computer \\computer-hostname /add`
