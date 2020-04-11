@@ -15,8 +15,9 @@
      * `vi /etc/hosts` and change the old hostname to the new one (second line, will read `127.0.0.1   ubuntu`)
      * `vi /etc/cloud/cloud.cfg`
      * Search for preserve_hostname and change the value from false to true
-Adding a named sudo user 
-* `adduser final.project`
-     * You will be asked a series of questions. The password is required and all other fields are optional.
-     * Confirm that the information is correct by entering Y
-* `usermod -aG sudo final.project`
+
+* Adding a named sudo user 
+     * `adduser final.project`
+          * You will be asked a series of questions. The password is required and all other fields are optional.
+          * Confirm that the information is correct by entering Y
+     * `usermod -aG sudo final.project`
