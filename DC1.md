@@ -17,6 +17,9 @@
      * Select "Return to Main Menu" (`4`)
      * Select "Windows Update Settings" (`5`)
           * `m`
+     * Select "Domain/Workgroup" (`1`)
+          * `d`
+          * `final.local`
      * Select "Computer Name" (`2`)
           * dc1-final
           * Select "yes" when asked to restart to save these configs
@@ -45,4 +48,4 @@
      * You will need to create two new users: one named "final.project", and the other named "final.project-adm"
      * In PowerShell, enter the command 'New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount
           * You will be asked to input the desired password after entering this command
-     * In PowerShell, enter the command `ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm`
+     * In PowerShell, enter the command `ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm"`
