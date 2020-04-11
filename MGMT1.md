@@ -7,7 +7,7 @@
           * Make updates manual
           * IP address of 172.16.1.14
           * Gateway of 172.16.1.2
-          * DNS of 172.16.1.12
+          * DNS of 172.16.1.12,13
           * Hostname should be mgmt1-final
           * Computer should auto-restart
 * Domain Join
