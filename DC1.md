@@ -29,22 +29,20 @@
           * Enter the password when requested
           * When asked to continue, enter `y`
      * The system will reboot
-Forward Lookup Zones
-Add-DnsServerResourceRecordA -Name 'w1-test' -ZoneName 'test.local' -IPv4Address 172.16.1.100
-          * Be sure to do this with every computer on your network, the only difference being the `-Name` and the `-IPv4Address`
+* Adding Forward Lookup Zones
+     * In PowerShell, enter the command 'Add-DnsServerResourceRecordA -Name 'w1-test' -ZoneName 'final.local' -IPv4Address 172.16.1.100'
+          * Be sure to do this with every computer on your network, including the one you are on now, the only difference being the `-Name` and the `-IPv4Address`
 
-Reverse Lookup Zones
-Add-DnsServerPrimaryZone -NetworkID “172.16.1.0/24” -ReplicationScope “Domain”
-Add-DnsServerResourceRecordPTR -PtrDomainName "1.16.172.in-addr.arpa" -Name '172.16.1.100' -ZoneName 'final.local'
+* Reverse Lookup Zones
+     * In PowerShell, enter the command `Add-DnsServerPrimaryZone -NetworkID “172.16.1.0/24” -ReplicationScope “Domain”`
+     * In PowerShell, enter the command `Add-DnsServerResourceRecordPTR -PtrDomainName "1.16.172.in-addr.arpa" -Name '172.16.1.100' -ZoneName 'final.local'`
           * Be sure to do this with every computer on your network, including the one you are on now, the only difference being the `-Name`
-
 * Adding Computers to the Domain
      * For each computer, on the regular command line, enter `net computer \\computer-hostname /add`
           * Be sure to do this with every computer on your network
      * For instance, if you wanted to add the computer named w1-final, you would enter `net computer \\w1-final /add`
 * Adding Domain Users
-New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount
-* You will be asked to input the desired password after entering this command
-`ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm`
-1. final.project
-2. final.project-adm (administrators and domain admins)
+     * You will need to create two new users: one named "final.project", and the other named "final.project-adm"
+     * In PowerShell, enter the command 'New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount
+          * You will be asked to input the desired password after entering this command
+     * In PowerShell, enter the command `ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm`
