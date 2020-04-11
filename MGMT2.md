@@ -18,7 +18,7 @@
           * Save and exit with `:wq`
 
 * Adding a named sudo user 
-     * `adduser final.project`
+     * `adduser final`
           * You will be asked a series of questions. The password is required and all other fields are optional.
           * Confirm that the information is correct by entering `Y`
-     * `usermod -aG sudo final.project`
+     * `usermod -aG sudo final`
