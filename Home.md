@@ -14,8 +14,8 @@
 <tr><th>[[W1]]</th><td>Windows 10</td><td>- DHCP Client/Domain Joined .100-.150</td></tr>
 <tr><th>[[W2]]</th><td>Windows 10</td><td>- DHCP Client/Domain Joined .100-.150</td></tr>
 <tr><th>[[MGMT2]]</th><td>Ubuntu 18 Cloud Server</td><td>- Ansible/Network Management<br/>- 172.16.1.16</td></tr>
-<tr><th>[[DFS1]]</th><td>Server 2019 Core</td><td>- Distributed File System that Stores Domain User Profiles & Desktop</td></tr>
-<tr><th>[[DFS2]]</th><td>Server 2019 Core</td><td>- Distributed File System that Stores Domain User Profiles & Desktop</td></tr>
+<tr><th>[[DFS1]]</th><td>Server 2019 Core</td><td>- Distributed File System that Stores Domain User Profiles & Desktop<br/>- 172.16.1.17</td></tr>
+<tr><th>[[DFS2]]</th><td>Server 2019 Core</td><td>- Distributed File System that Stores Domain User Profiles & Desktop<br/>- 172.16.1.18</td></tr>
 <tr><th>[[Util]]</th><td>CentOS 7</td><td>- Domain Joined<br/>- 172.16.1.15</td></tr>
 </tbody>
 </table>
