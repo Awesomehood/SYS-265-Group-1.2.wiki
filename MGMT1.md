@@ -20,3 +20,6 @@ open powershell
      * Enter the command `Install-WindowsFeature RSAT-DNS-Server`
      * Enter the command `Install-WindowsFeature RSAT-File-Services`
      * Under the Server Manager Dashboard, add dc1 and dc2 to the list of managed servers (listed as Step 3)
+     * Under Manage, select DNS
+     * Under dc1-final--> Forward Lookup Zones, right click final.local and select "Properties"
+     * Select the tab "Zone Transfers", check the box next to "Allow zone transfers", and select "To any server" underneath it. Select "Apply" and then "OK".
