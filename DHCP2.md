@@ -6,14 +6,14 @@
      * Login as root with the usual Champlain password
 * Network Configuration (Static)
      * `sudo -i`
-     * `nmcli con mod ens192 ipv4.addresses 172.16.1.10/24 ipv4.gateway 172.16.1.2`
+     * `nmcli con mod ens192 ipv4.addresses 172.16.1.11/24 ipv4.gateway 172.16.1.2`
      * `nmcli con mod ens192 ipv4.dns 172.16.1.12,172.16.1.13 ipv4.dns-search final.local`
      * `nmcli con mod ens192 ipv4.method manual ipv6.method ignore autoconnect yes`
      * `nmcli con up ens192`
      * `systemctl restart NetworkManager`
 * Changing the Hostname 
      * `sudo -i`
-     * `hostnamectl set-hostname dhcp1-final`
+     * `hostnamectl set-hostname dhcp2-final`
 * Adding a Privileged User 
      * `sudo -i`
      * `useradd final`
