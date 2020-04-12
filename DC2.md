@@ -28,12 +28,3 @@
      * **Note:** the following must be done **ONLY** after completing the initial configuration section of mgmt1-final
           * Enter the command `Add-DnsServerSecondaryZone -MasterServers "172.16.1.12" -Name final.local -ZoneFile final.local`
           * Enter the command `Start-DnsServerZoneTransfer -Name "final.local"`
-* Adding Computers to the Domain
-     * For each computer, on the regular command line, enter `net computer \\computer-hostname /add`
-          * Be sure to do this with every computer on your network
-          * For instance, if you wanted to add the computer named w1-final, you would enter `net computer \\w1-final /add`
-* Adding Domain Users
-     * You will need to create two new users: one named "final.project", and the other named "final.project-adm"
-     * In PowerShell, enter the command `New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount`
-          * You will be asked to input the desired password after entering this command
-     * In PowerShell, enter the command `ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm"`
