@@ -1,3 +1,5 @@
+# Initial System Configuration:
+
 * Before opening the VM: 
      * In settings, change the network adapter 1 to the LAN connection
      * Power on and open the VM
@@ -27,3 +29,5 @@
           * Enter the credentials for the dc1 administrator account
           * Select "No"
           * Select "Yes"
+
+***
