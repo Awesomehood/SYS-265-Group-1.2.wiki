@@ -14,7 +14,6 @@
 * Changing the Hostname 
      * `sudo -i`
      * `hostnamectl set-hostname dhcp1-final`
-     * You will be prompted to restart
 * Adding a Privileged User 
      * `sudo -i`
      * `useradd final`
