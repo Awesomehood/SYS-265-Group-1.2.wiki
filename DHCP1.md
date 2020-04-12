@@ -25,7 +25,7 @@
      * `sudo -i`
      * `vi /etc/ssh/sshd_config`
           * Find the line `#PermitRootLogin yes` and edit it so that there is no `#` and `yes` is replaced with `no`
-               * [Before](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/3#issue-598394556)) 
+               * [Before](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/3#issue-598394556) 
                * [After](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/4#issue-598394624) 
           * Save and exit the document with `:wq`
      * `systemctl restart sshd`
