@@ -29,7 +29,7 @@
           * When asked to continue, enter `y`
      * The system will reboot
 * Adding Forward Lookup Zones
-     * In PowerShell, enter the command 'Add-DnsServerResourceRecordA -Name 'w1-final' -ZoneName 'final.local' -IPv4Address 172.16.1.100'
+     * In PowerShell, enter the command `Add-DnsServerResourceRecordA -Name 'w1-final' -ZoneName 'final.local' -IPv4Address 172.16.1.100`
           * Be sure to do this with every computer on your network, including the one you are on now, the only difference being the `-Name` and the `-IPv4Address`
 
 * Reverse Lookup Zones
@@ -42,6 +42,6 @@
           * For instance, if you wanted to add the computer named w1-final, you would enter `net computer \\w1-final /add`
 * Adding Domain Users
      * You will need to create two new users: one named "final.project", and the other named "final.project-adm"
-     * In PowerShell, enter the command 'New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount
+     * In PowerShell, enter the command `New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount`
           * You will be asked to input the desired password after entering this command
      * In PowerShell, enter the command `ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm"`
