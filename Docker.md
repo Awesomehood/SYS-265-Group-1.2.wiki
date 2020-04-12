@@ -1,3 +1,7 @@
+https://github.com/hfroio6/Tech_Journal/wiki/SYS265-S20:-Week-5
+
+
+
 * Before opening the VM: 
      * In settings, change the network adapter 1 to the LAN connection
      * Power on and open the VM
