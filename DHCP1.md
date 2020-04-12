@@ -19,7 +19,7 @@
      * `useradd final`
      * `passwd final`
           * A new password will be requested; enter it and then re-enter
-     * `usermod -aG wheel test`
+     * `usermod -aG wheel final`
 * Disabling Root Login for SSH
      * `sudo -i`
      * `vi /etc/ssh/sshd_config`
