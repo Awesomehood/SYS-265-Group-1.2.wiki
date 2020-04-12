@@ -23,3 +23,9 @@ open powershell
      * Under Manage, select DNS
      * Under dc1-final--> Forward Lookup Zones, right click final.local and select "Properties"
      * Select the tab "Zone Transfers", check the box next to "Allow zone transfers", and select "To any server" underneath it. Select "Apply" and then "OK".
+     * Repeat, but with dc1-final--> Reverse Lookup Zones instead
+     * While still in DNS Manager, under dc2-final, right-click Reverse Lookup Zones and select New Zone
+     * Select "Secondary Zone" and click "Next"
+     * Select "IPv4 Reverse Lookup Zone" and click "Next"
+     * Select "Network ID" and input "172.16.1"
+     * Input "172.16.1.12", select "Next", and select "Finish"
