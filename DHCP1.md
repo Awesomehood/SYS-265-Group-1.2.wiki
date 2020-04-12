@@ -29,7 +29,10 @@
           * Save and exit the document with `:wq`
      * `systemctl restart sshd`
 * Joining the Domain
+yum install dnf
+     * dnf install realmd sssd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation
      * `realm join final.local -U Administrator`
           * enter the corresponding password
+     * systemctl restart sssd
 
 ***
