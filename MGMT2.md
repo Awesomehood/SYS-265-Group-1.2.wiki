@@ -16,6 +16,7 @@
      * `vi /etc/hosts` and change the old hostname to the new one (second line, will read `127.0.0.1   ubuntu`)
      * `vi /etc/cloud/cloud.cfg`
           * Search for `preserve_hostname` and change the value from `false` to `true`
+          * Should look something like [this](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/2#issue-598378773)
           * Save and exit with `:wq`
 
 * Adding a named sudo user 
