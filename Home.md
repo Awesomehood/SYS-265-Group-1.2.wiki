@@ -20,7 +20,7 @@
 </tbody>
 </table>
 
-* video demos links
+* [[Video demos links]]
 * [[RVTM]]
 
 make screenshots of all systems after milestone 1
