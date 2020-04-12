@@ -45,3 +45,11 @@
      * In PowerShell, enter the command `New-ADUser -Name final.project -AccountPassword(Read-Host  -AsSecureString "AccountPassword") -PassThru | Enable-ADAccount`
           * You will be asked to input the desired password after entering this command
      * In PowerShell, enter the command `ADD-ADGroupMember -Identity "Domain Admins" -Members "final.project-adm"`
+* Secondary Domain
+     * Back in the normal command line, enter the following:
+          * 'sconfig'
+          * `8`
+          * `1`
+          * `2`
+          * `127.0.0.1`
+          * `172.16.1.13`
