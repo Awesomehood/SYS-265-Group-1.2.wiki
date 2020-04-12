@@ -22,12 +22,11 @@
           * A new password will be requested; enter it and then re-enter
      * `usermod -aG wheel test`
 * Disabling Root Login for SSH
-###Login to test-hayley through PuTTy on mgmt01 with a normal account and enable root privileges
      * `sudo -i`
      * `vi /etc/ssh/sshd_config`
           * Find the line `#PermitRootLogin yes` and edit it so that there is no `#` and `yes` is replaced with `no`
-               * Before (include image) 
-               * After (include image) 
+               * [Before](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/3#issue-598394556)) 
+               * [After](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/4#issue-598394624) 
           * Save and exit the document with `:wq`
      * `systemctl restart sshd`
 
