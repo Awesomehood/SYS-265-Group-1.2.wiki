@@ -3,14 +3,14 @@
 * Before opening the VM: 
      * In settings, change the network adapter 1 to the LAN connection
      * Power on and open the VM
-     * In the machine, when prompted, change the administrator password for the Server Core machine
+     * Login as root with the usual Champlain password
 * Network Configuration (Static)
-`sudo -i`
-`nmcli con mod ens192 ipv4.addresses 172.16.1.10/24 ipv4.gateway 172.16.1.2`
-`nmcli con mod ens192 ipv4.dns 172.16.1.12,172.16.1.13 ipv4.dns-search final.local`
-`nmcli con mod ens192 ipv4.method manual`
-`nmcli con up ens192`
-`systemctl restart NetworkManager`
+     * `sudo -i`
+     * `nmcli con mod ens192 ipv4.addresses 172.16.1.10/24 ipv4.gateway 172.16.1.2`
+     * `nmcli con mod ens192 ipv4.dns 172.16.1.12,172.16.1.13 ipv4.dns-search final.local`
+     * `nmcli con mod ens192 ipv4.method manual`
+     * `nmcli con up ens192`
+     * `systemctl restart NetworkManager`
 * Changing the Hostname 
      * `sudo -i`
      * `hostnamectl set-hostname dhcp1-final`
