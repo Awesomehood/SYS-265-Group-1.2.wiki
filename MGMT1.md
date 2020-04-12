@@ -11,7 +11,7 @@
           * Hostname should be mgmt1-final
           * Computer should auto-restart
 * Domain Join
-     * In powershell with admin priveleges, **after configuring ad1 and adding mgmt1 to the domain on it**, enter "add-computer –domainname "final.local" -restart"
+     * In powershell with admin priveleges, **after configuring dc1 and adding mgmt1 to the domain on it**, enter "add-computer –domainname "final.local" -restart"
           * Computer should auto-restart again, be sure to log back in through the domain (@hayley.local)
 * How to manage dc1/2 through Server 2019 GUI
 open powershell
