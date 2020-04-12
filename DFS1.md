@@ -8,17 +8,22 @@
      * Select the number for the Network Adapter Index you want to use. All possible options will be displayed for you. In this case, we will select 1.
      * Select "Set Network Adapter Settings" (1) and input the following:
           * `s`
-          * `172.16.1.12`
+          * `172.16.1.17`
           * `255.255.255.0`
           * `172.16.1.2`
      * Select "Set DNS Servers" (`2`) and input the following:
-          * `172.16.1.2`
+          * `172.16.1.12`
+          * `172.16.1.13`
           * ENTER
      * Select "Return to Main Menu" (`4`)
      * Select "Windows Update Settings" (`5`)
           * `m`
-###     * Select "Domain" (`5`)
- ###         * `m`
      * Select "Computer Name" (`2`)
-          * dc1-final
+          * dfs1-final
           * Select "yes" when asked to restart to save these configs
+     * Once Restarted, logon again and enter 'sconfig' and Select "Domain" (`1`)
+          * `d`
+          * `final.local`
+          * Enter the credentials for the dc1 administrator account
+          * Select "No"
+          * Select "Yes"
