@@ -24,6 +24,4 @@
 * [[RVTM]]
 
 make screenshots of all systems after milestone 1
-edit finalized addresses for W1, W2, MGMT2, DFS1, and DFS2
-use ncli instead of nmtui for centos and ubuntu
 It is an excellent idea for the other team member to run the test to ensure the validity of the test procedure.
