@@ -29,5 +29,8 @@
                * [After](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/4#issue-598394624) 
           * Save and exit the document with `:wq`
      * `systemctl restart sshd`
+* Joining the Domain
+     * `realm join final.local -U Administrator`
+          * enter the corresponding password
 
 ***
