@@ -17,11 +17,17 @@
           * Computer should auto-restart again, be sure to log back in through the domain (@hayley.local)
 * How to manage dc1/2 through Server 2019 GUI
 open powershell
+     * Login as the domain administrator
      * Enter the command `Install-WindowsFeature RSAT-AD-Tools`
      * Enter the command `Install-WindowsFeature RSAT-DHCP`
      * Enter the command `Install-WindowsFeature RSAT-DNS-Server`
      * Enter the command `Install-WindowsFeature RSAT-File-Services`
      * Under the Server Manager Dashboard, add dc1 and dc2 to the list of managed servers (listed as Step 3)
+     * After doing so, there will be a hazard symbol next to the notifications icon. Click and and select the option to promote dc2-final to a domain controller
+          * Add it to an existing domain
+          * Add the domain user credentials and select "Next"
+          * Add a password for recovery and select "Next"
+          * Continue throughout the process with the defaults and install
      * Under Manage, select DNS
      * Under dc1-final--> Forward Lookup Zones, right click final.local and select "Properties"
      * Select the tab "Zone Transfers", check the box next to "Allow zone transfers", and select "To any server" underneath it. Select "Apply" and then "OK".
