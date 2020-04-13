@@ -1,3 +1,5 @@
+# Initial System Configuration:
+
 * Before opening the VM: 
      * In settings, change the network adapter 1 to the LAN connection
      * Power on and open the VM
@@ -28,3 +30,5 @@
      * **Note:** the following must be done **ONLY** after completing the initial configuration section of mgmt1-final
           * Enter the command `Add-DnsServerSecondaryZone -MasterServers "172.16.1.12" -Name final.local -ZoneFile final.local`
           * Enter the command `Start-DnsServerZoneTransfer -Name "final.local"`
+
+***
