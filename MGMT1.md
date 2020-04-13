@@ -1,3 +1,5 @@
+# Initial System Configuration:
+
 * Before opening the VM: 
      * In settings, change the network adapter 1 to the LAN connection
      * Power on and open the VM
@@ -29,3 +31,5 @@ open powershell
      * Select "IPv4 Reverse Lookup Zone" and click "Next"
      * Select "Network ID" and input "172.16.1"
      * Input "172.16.1.12", select "Next", and select "Finish"
+
+***
