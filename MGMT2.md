@@ -1,3 +1,5 @@
+# Initial System Configuration:
+
 * Before opening the VM: 
      * In settings, change the network adapter 1 to the LAN connection
      * Power on and open the VM
@@ -24,3 +26,5 @@
           * You will be asked a series of questions. The password is required and all other fields are optional.
           * Confirm that the information is correct by entering `Y`
      * `usermod -aG sudo final`
+
+***
