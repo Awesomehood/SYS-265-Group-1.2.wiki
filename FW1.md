@@ -1,3 +1,5 @@
+# Initial System Configuration:
+
 * Configuration on the FW1 Machine
      * Before opening the VM, in settings, change network adapter 1 to WAN and network adapter 2 to the LAN connection
      * Power on and open the VM
@@ -33,3 +35,5 @@
           * Uncheck block RFC1918 Private Networks (Step 4)
           * Change the default password
      * The system you are on should be able to ping your LAN's default gateway 10.0.5.2 and resolve and ping google.com
+
+***
