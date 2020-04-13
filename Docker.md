@@ -1,3 +1,5 @@
+# Initial System Configuration:
+
 https://github.com/hfroio6/Tech_Journal/wiki/SYS265-S20:-Week-5
 https://docs.google.com/document/d/1YQ0W1t90P45j7zFtNXlgy7V4u-dKHVuQGuFB5HOHTv0/edit
 
@@ -28,3 +30,5 @@ https://docs.google.com/document/d/1YQ0W1t90P45j7zFtNXlgy7V4u-dKHVuQGuFB5HOHTv0/
           * You will be asked a series of questions. The password is required and all other fields are optional.
           * Confirm that the information is correct by entering `Y`
      * `usermod -aG sudo final`
+
+***
