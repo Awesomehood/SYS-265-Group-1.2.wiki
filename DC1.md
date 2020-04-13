@@ -55,5 +55,6 @@
           * `2`
           * `127.0.0.1`
           * `172.16.1.13`
+     * Back in PowerShell, enter the command `Set-DnsServerForwarder 172.16.1.13`
 
 ***
