@@ -1,9 +1,4 @@
 # Initial System Configuration:
-
-https://github.com/hfroio6/Tech_Journal/wiki/SYS265-S20:-Week-5
-https://docs.google.com/document/d/1YQ0W1t90P45j7zFtNXlgy7V4u-dKHVuQGuFB5HOHTv0/edit
-
-
 * Before opening the VM: 
      * In settings, change the network adapter 1 to the LAN connection
      * Power on and open the VM
