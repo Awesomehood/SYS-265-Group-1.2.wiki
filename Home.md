@@ -24,5 +24,6 @@
 * [[RVTM]]
 
 make screenshots of all systems after milestone 1
+
 make screenshots of all systems after milestone 2
 It is an excellent idea for the other team member to run the test to ensure the validity of the test procedure.
