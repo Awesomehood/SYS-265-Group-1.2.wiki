@@ -39,3 +39,15 @@ open powershell
      * Input "172.16.1.12", select "Next", and select "Finish"
 
 ***
+
+# Ansible Configuration - Node
+* Login as Administrator on the final.local domain
+* Open PowerShell as an Administrator and make sure you are in the Administrator's user directory
+* Enter the following commands:
+     * `wget https://raw.githubusercontent.com/ansible/ansible/devl/examples/scripts/ConfigureRemotingForAnsible.ps1n -outfile ansible.ps1`
+          * `Check with ls .\ansible.ps1`
+     * `Unblock-File .\ansible.ps1`
+     * `.\ansible.ps1 -Verbose`
+
+***
+
