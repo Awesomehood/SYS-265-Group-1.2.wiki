@@ -1,10 +1,8 @@
-<table class="t1" summary="Requirements Verification Traceability Matrix">
-<caption>SYS265 Group 1.2 Final Project</caption>
-<thead>
-<tr><th>Requirement/POC</th><th>Test</th><th>Expected Results</th><th>Actual Results</th><th>Pass/Fail</th></tr>
-</thead>
-<tbody>
-<tr><td>1. Hayley Froio<br/>Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.</td><td>I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the IP address of the powered off domain controller. </td><td>Each system will show the domain username, the system the user is logged onto, and the ping will fail.</td><td>What actually happened?</td><td>Did Expected == Actual?</td></tr>
+# Requirements Verification Traceability Matrix
+## SYS265 Group 1.2 Final Project
+Requirement/POC</th><th>Test</th><th>Expected Results</th><th>Actual Results</th><th>Pass/Fail</th></tr>
+
+1. Hayley Froio<br/>Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.</td><td>I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the IP address of the powered off domain controller. </td><td>Each system will show the domain username, the system the user is logged onto, and the ping will fail.</td><td>What actually happened?</td><td>Did Expected == Actual?</td></tr>
 <tr><td>2. First Lastname<br/>DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.</td><td>Detailed steps of how you will test this.</td><td>What a passing test should look like</td><td>What actually happened?</td><td>Did Expected == Actual?</td></tr>
 <tr><td>3. Hayley Froio<br/>MGMT2 will be an Ansible controller system that can control your entire domain (including the firewall), with the exception of Windows workstations. You should be able to run interactive commands against all these systems.</td><td>Detailed steps of how you will test this. ansible windows -i inventory.txt -m win_ping --ask-pass ; ansible linux -m ping -i inventory.txt ; anible firewall -m ping -i inventory.txt</td><td>What a passing test should look like</td><td>What actually happened?</td><td>Did Expected == Actual?</td></tr>
 <tr><td>4. Hayley Froio<br/>Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook.</td><td>Detailed steps of how you will test this.</td><td>What a passing test should look like</td><td>What actually happened?</td><td>Did Expected == Actual?</td></tr>
