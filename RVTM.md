@@ -7,9 +7,9 @@
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 2. First Lastname
-     1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     1. **Requirement/POC:** DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
+     2. **Test:** Detailed steps of how you will test this.
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 3. Hayley Froio
@@ -32,32 +32,32 @@
      5. **Pass/Fail:** Did Expected == Actual?
 6. First Lastname
      1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     2. **Test:** Detailed steps of how you will test this.
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 7. First Lastname
      1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     2. **Test:** Detailed steps of how you will test this.
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 8. First Lastname
      1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     2. **Test:** Detailed steps of how you will test this.
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 9. First Lastname
      1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     2. **Test:** Detailed steps of how you will test this.
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 10. First Lastname
      1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     2. **Test:** Detailed steps of how you will test this.
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 11. Hayley Froio
