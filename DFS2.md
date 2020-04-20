@@ -31,3 +31,14 @@
           * Select "Yes"
 
 ***
+
+# Ansible Configuration - Node
+* Login as Administrator on the final.local domain
+* Enter the following commands:
+     * `powershell`
+     * `wget https://raw.githubusercontent.com/ansible/ansible/devl/examples/scripts/ConfigureRemotingForAnsible.ps1n -outfile ansible.ps1`
+          * `Check with ls .\ansible.ps1`
+     * `Unblock-File .\ansible.ps1`
+     * `.\ansible.ps1 -Verbose`
+
+***
