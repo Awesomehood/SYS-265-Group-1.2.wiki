@@ -104,6 +104,7 @@ Windows Automation:
 Adding users
 linux_users.yml
 https://www.linuxsysadmins.com/ansible-playbook-to-create-users-and-groups/
+https://viewsby.wordpress.com/2014/11/14/ansible-create-user-with-password-in-ubuntulinux/ -->password
 https://docs.ansible.com/ansible/latest/modules/user_module.html
 
 windows_users.yml
