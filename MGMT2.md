@@ -29,38 +29,31 @@
 
 ***
 
-Ansible Configuration
-specify in all system configs to create a user named final and share the same pass
-Install Ansible with the following commands as named user:
-    sudo apt-add-repository ppa:ansible/ansible
-    sudo apt-get update
-    sudo apt-get install sshpass ansible -y
-    sudo apt-get install python-pip python-setuptools -y
-    sudo -H pip install wheel pywinrm pywinrm[kerberos]
-note that sudo passwords need to be the same for controller AND nodes
-
-Make deployer users sudo users on ansible1 and ansible2 specifically so they can elevate to root without a password
-    Use the command sudo vi /etc/sudoers.d/sys265 and enter the code from here(https://github.com/hfroio6/Tech_Journal/blob/master/sudoers.d/sys265%20-%20Ansible)
-    be sure to enter a passphraae
-    This must be done on each Ansible machine
-Create an RSA keypair as the deployer user on controller with the command ssh-keygen -t rsa
-    do not enter a passphrase for rsa gen; go with all defaults
-    Check with the command eval $(ssh-agent)
-    Add lease time with the command ssh-add -t 14400
-Add deployer@controller's public key to the deployer accounts on ansible1 and ansible2
-    ssh-copy-id final@util-final
-add ssh id to all systems except for W1+2
-You should be able to access these accounts without the password with the command ssh user@host
-
-As final in controller's /home/final (or ~) directory, enter the commands:
-    mkdir -p ansible/roles
-    cd ansible/
-    vi inventory.txt
-        Enter the code from here(https://github.com/hfroio6/Tech_Journal/blob/master/inventory1.txt)
-Confirm basic Ansible connectivity with the command ansible all -m ping -i inventory.txt
-Try operating system commands like ansible all -a id -i inventory.txt
-
-Apache playbook installation:
+# Ansible Configuration - Controller
+* Login as the newly created named sudo-user "final", but do not elevate to sudo
+* Install Ansible with the following commands:
+     * `sudo apt-add-repository ppa:ansible/ansible`
+     * `sudo apt-get update`
+     * `sudo apt-get install sshpass ansible -y`
+     * `sudo apt-get install python-pip python-setuptools -y`
+     * `sudo -H pip install wheel pywinrm pywinrm[kerberos]`
+          * Note that nodes' passwords need to be the same for controller AND nodes
+* Create an RSA keypair as the deployer user on controller with the command `ssh-keygen -t rsa`
+     * Go with all defaults
+     * Check with the command `eval $(ssh-agent)`
+* Add lease time with the command `ssh-add -t 14400`
+* Add this public key to the nodes with `ssh-copy-id final@hostname`
+     * You should be able to access these accounts without the password with the command `ssh user@host`
+* In the /home/final (or ~) directory, enter the commands:
+     * `mkdir -p ansible/roles`
+     * `cd ansible/`
+     * `vi inventory.txt`
+            * Enter the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/inventory1.txt)
+* Once all systems have been configured, confirm basic Ansible connectivity with the following commands: 
+     * For Linux: `ansible linux -m ping -i inventory.txt`
+     * For Windows: `ansible windows -i inventory.txt -m win_ping --ask-pass`
+     * For OpenBSD: `ansible openbsd -m ping -i inventory.txt`
+# Apache playbook installation:
     Add the ansible1 user to the apache role in inventory.txt
         Example(https://github.com/hfroio6/Tech_Journal/blob/master/inventory3.txt)
     In the Ansible directory, enter the command ansible-galaxy install geerlingguy.apache -p roles/
