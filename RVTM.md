@@ -13,73 +13,73 @@
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 3. Hayley Froio
-     1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     1. **Requirement/POC:** MGMT2 will be an Ansible controller system that can control your entire domain (including the firewall), with the exception of Windows workstations. You should be able to run interactive commands against all these systems.
+     2. **Test:** Detailed steps of how you will test this; ansible windows -i inventory.txt -m win_ping --ask-pass ; ansible linux -m ping -i inventory.txt ; ansible openbsd -m ping -i inventory.txt
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 4. Hayley Froio
-     1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     1. **Requirement/POC:** Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook.
+     2. **Test:** Detailed steps of how you will test this.
+     3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 5. Hayley Froio
-     1. **Requirement/POC:**
-     2. **Test:**
-     3. **Expected Results:**
+     1. **Requirement/POC:** MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all windows systems to the domain and at least one of your Linux systems.
+     2. **Test:** I will log in as a domain user in each of the systems, and execute the `whoami` and `hostname` commands in the command line. 
+     3. **Expected Results:** Each system will show the domain username and the system the user is logged onto.
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 6. First Lastname
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 7. First Lastname
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 8. First Lastname
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 9. First Lastname
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 10. First Lastname
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 11. Hayley Froio
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Use Ansible to install an apt-package.
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 12. Hayley Froio
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Use Ansible to install a yum package.
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 13. Hayley Froio
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 14. Hayley Froio
-     1. **Requirement/POC:**
+     1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
