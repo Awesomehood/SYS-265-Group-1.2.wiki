@@ -2,8 +2,8 @@
 ## SYS265 Group 1.2 Final Project
 1. Hayley Froio
      1. **Requirement/POC:** Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
-     2. **Test:**
-     3. **Expected Results:**
+     2. **Test:** I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the IP address of the powered off domain controller. 
+     3. **Expected Results:** Each system will show the domain username, the system the user is logged onto, and the ping will fail.
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
 2. First Lastname
