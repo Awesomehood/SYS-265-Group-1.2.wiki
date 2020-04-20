@@ -88,3 +88,7 @@ https://docs.ansible.com/ansible/latest/modules/win_user_module.html#win-user-mo
 
 firewall:
 https://docs.netgate.com/pfsense/en/latest/book/openvpn/configuring-users.html
+
+
+https://docs.ansible.com/ansible/latest/modules/yum_module.html
+https://docs.ansible.com/ansible/latest/modules/apt_module.html
