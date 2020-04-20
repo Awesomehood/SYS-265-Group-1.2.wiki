@@ -56,9 +56,9 @@
 
 ***
 
-# Apache playbook installation
-Add the ansible1 user to the apache role in inventory.txt
-    Example(https://github.com/hfroio6/Tech_Journal/blob/master/inventory3.txt)
+# Apache Playbook Installation - Linux
+* Add util-final to the apache role in inventory.txt
+     * [Example](https://github.com/hfroio6/Tech_Journal/blob/master/inventory3.txt)
 In the Ansible directory, enter the command ansible-galaxy install geerlingguy.apache -p roles/
 In ansible1, enter the following commands to fulfill prerequisites:
      firewall-cmd --permanent --add-port=80/tcp
@@ -70,6 +70,7 @@ In a web browser, go to http://util-final.final.local to see if the installation
 
 ***
 
+# Playbook Installation - Windows
     Create a playbook called windows_software.yml within the roles directory with the code fromhere
         If you would like this to uninstall these programs instead, change the state to absent
     Execute the playbook with the command ansible-playbook -i inventory.txt roles/windows_playbook.yml --ask-pass
