@@ -1,6 +1,11 @@
 # Requirements Verification Traceability Matrix
 ## SYS265 Group 1.2 Final Project
-Requirement/POC</th><th>Test</th><th>Expected Results</th><th>Actual Results</th><th>Pass/Fail</th></tr>
+1. Test
+     1. Requirement/POC
+     1. Test
+     1. Expected Results
+     1. Actual Results
+     1. Pass/Fail
 
 1. Hayley Froio<br/>Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.</td><td>I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the IP address of the powered off domain controller. </td><td>Each system will show the domain username, the system the user is logged onto, and the ping will fail.</td><td>What actually happened?</td><td>Did Expected == Actual?</td></tr>
 <tr><td>2. First Lastname<br/>DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.</td><td>Detailed steps of how you will test this.</td><td>What a passing test should look like</td><td>What actually happened?</td><td>Did Expected == Actual?</td></tr>
