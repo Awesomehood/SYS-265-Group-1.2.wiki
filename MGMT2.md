@@ -53,41 +53,23 @@
      * For Linux: `ansible linux -m ping -i inventory.txt`
      * For Windows: `ansible windows -i inventory.txt -m win_ping --ask-pass`
      * For OpenBSD: `ansible openbsd -m ping -i inventory.txt`
-# Apache playbook installation:
-    Add the ansible1 user to the apache role in inventory.txt
-        Example(https://github.com/hfroio6/Tech_Journal/blob/master/inventory3.txt)
-    In the Ansible directory, enter the command ansible-galaxy install geerlingguy.apache -p roles/
-    In ansible1, enter the following commands to fulfill prerequisites:
-        firewall-cmd --permanent --add-port=80/tcp
-        reload firewall config: firewall-cmd --reload
-        systemctl start httpd
-    In controller, create a playbook called apache.yml within the roles directory with the code from here(https://github.com/hfroio6/Tech_Journal/blob/master/apache.yml)
-    Execute the playbook with the command ansible-playbook -i inventory.txt roles.apache.yml
-    In a web browser, go to http://util-final.final.local to see if the installation is successful
 
-Apache playbook installation:
-    Add the ansible1 user to the apache role in inventory.txt
-        Example(https://github.com/hfroio6/Tech_Journal/blob/master/inventory3.txt)
-    In the Ansible directory, enter the command ansible-galaxy install geerlingguy.apache -p roles/
-    In ansible1, enter the following commands to fulfill prerequisites:
-        firewall-cmd --permanent --add-port=80/tcp
-        reload firewall config: firewall-cmd --reload
-        systemctl start httpd
-    In controller, create a playbook called apache.yml within the roles directory with the code from here(https://github.com/hfroio6/Tech_Journal/blob/master/apache.yml) --  make sure there are spaces after the : for vhosts
-    Execute the playbook with the command ansible-playbook -i inventory.txt roles/apache.yml
-    In a web browser, go to http://util-final.final.local to see if the installation is successful
+***
 
-Windows Automation:
-    In mgmt01, run PowerShell as domain admin, cd to your admin user directory, and enter the following commands
-        wget https://raw.githubusercontent.com/ansible/ansible/devl/examples/scripts/ConfigureRemotingForAnsible.ps1n -outfile ansible.ps1
-            Check with ls .\ansible.ps1
-        Unblock-File .\ansible.ps1
-        .\ansible.ps1 -Verbose
-            This step will take a few minutes
-    Update your inventory file to add a new group called windows with mgmt01-yourname as the host in that group, and include the variables associated with that group [windows:vars]
-        Use the code from here
-    From controller, test the connection with the command ansible windows -i inventory.txt win_ping --ask-pass
-        Be sure to use the mgmt01 user's password
+# Apache playbook installation
+Add the ansible1 user to the apache role in inventory.txt
+    Example(https://github.com/hfroio6/Tech_Journal/blob/master/inventory3.txt)
+In the Ansible directory, enter the command ansible-galaxy install geerlingguy.apache -p roles/
+In ansible1, enter the following commands to fulfill prerequisites:
+     firewall-cmd --permanent --add-port=80/tcp
+     reload firewall config: firewall-cmd --reload
+     systemctl start httpd
+In controller, create a playbook called apache.yml within the roles directory with the code from here(https://github.com/hfroio6/Tech_Journal/blob/master/apache.yml)
+Execute the playbook with the command ansible-playbook -i inventory.txt roles.apache.yml
+In a web browser, go to http://util-final.final.local to see if the installation is successful
+
+***
+
     Create a playbook called windows_software.yml within the roles directory with the code fromhere
         If you would like this to uninstall these programs instead, change the state to absent
     Execute the playbook with the command ansible-playbook -i inventory.txt roles/windows_playbook.yml --ask-pass
