@@ -28,6 +28,6 @@
 
 ***
 
-# Ansible Configuration
+# Ansible Configuration - Node
 * Login as the newly created named sudo-user "final", but do not elevate to sudo
 * Use the command sudo vi /etc/sudoers.d/sys265 and enter the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/sudoers.d.ansible)
