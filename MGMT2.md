@@ -85,7 +85,7 @@ Apache playbook installation:
     In a web browser, go to http://util-final.final.local to see if the installation is successful
 
 Windows Automation:
-    In mgmt01, run PowerShell as admin, cd to your admin user directory, and enter the following commands
+    In mgmt01, run PowerShell as domain admin, cd to your admin user directory, and enter the following commands
         wget https://raw.githubusercontent.com/ansible/ansible/devl/examples/scripts/ConfigureRemotingForAnsible.ps1n -outfile ansible.ps1
             Check with ls .\ansible.ps1
         Unblock-File .\ansible.ps1
@@ -109,3 +109,6 @@ https://docs.ansible.com/ansible/latest/modules/user_module.html
 
 windows_users.yml
 https://docs.ansible.com/ansible/latest/modules/win_user_module.html#win-user-module
+
+firewall:
+https://docs.netgate.com/pfsense/en/latest/book/openvpn/configuring-users.html
