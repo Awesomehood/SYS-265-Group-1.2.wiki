@@ -41,7 +41,7 @@
 ### On DHCP1
 * Run the command sudo yum install dhcp
 * Edit the new config file --> vi /etc/dhcp/dhcpd.conf
-* Here is what [DHCP1](https://imgur.com/a/3Ek7Qyx) should look like 
+* Here is what [DHCP2](https://imgur.com/a/3Ek7Qyx) should look like 
 * To start dhcp, enter systemctl start dhcpd 
 * enter the command systemctl enable dhcpd to enable it at start
 * enter firewall-cmd --add-service=dhcp --permanent
