@@ -8,10 +8,10 @@
      5. **Pass/Fail:** Did Expected == Actual?
 2. William Atwood
      1. **Requirement/POC:** DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
-     2. **Test:** Detailed steps of how you will test this.
-     3. **Expected Results:** What a passing test should look like
-     4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     2. **Test:** I will turn off DHCP1 and run ipconfig/release and /renew 
+     3. **Expected Results:** I should get a new IP in the 101-150 range
+     4. **Actual Results:** I got a new IP in the 101-150 range 
+     5. **Pass/Fail:** Did Expected == Actual? Yes
 3. Hayley Froio
      1. **Requirement/POC:** MGMT2 will be an Ansible controller system that can control your entire domain (including the firewall), with the exception of Windows workstations. You should be able to run interactive commands against all these systems.
      2. **Test:** Detailed steps of how you will test this; ansible windows -i inventory.txt -m win_ping --ask-pass ; ansible linux -m ping -i inventory.txt ; ansible openbsd -m ping -i inventory.txt
