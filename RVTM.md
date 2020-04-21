@@ -6,7 +6,7 @@
      3. **Expected Results:** Each system will show the domain username, the system the user is logged onto, and the ping will fail.
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
-2. First Lastname
+2. William Atwood
      1. **Requirement/POC:** DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
@@ -30,31 +30,31 @@
      3. **Expected Results:** Each system will show the domain username and the system the user is logged onto.
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
-6. First Lastname
+6. William Atwood
      1. **Requirement/POC:** Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
-7. First Lastname
+7. William Atwood 
      1. **Requirement/POC:** Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
-8. First Lastname
+8. William Atwood
      1. **Requirement/POC:** Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
-9. First Lastname
+9. William Atwood
      1. **Requirement/POC:** Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Did Expected == Actual?
-10. First Lastname
+10. William Atwood
      1. **Requirement/POC:** Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
