@@ -36,8 +36,9 @@ yum install dnf
      * `systemctl restart sssd`
 
 ***
-#DHCP Configuration
-###On DHCP1
+# DHCP Configuration
+
+### On DHCP1
 * Run the command sudo yum install dhcp
 * Edit the new config file --> vi /etc/dhcp/dhcpd.conf
 * Here is what [DHCP1](https://imgur.com/a/apnSuH2) should look like 
@@ -46,7 +47,7 @@ yum install dnf
 * enter firewall-cmd --add-service=dhcp --permanent
 * firewall-cmd --reload
 * firewall-cmd --list-all
-###On W1
+### On W1
 * Edit the IPv4 settings to obtain an IP address automatically and obtain a DNS server address automatically
 * open PowerShell --> Enter ipconfig /release
 * Enter ipconfig /renew
