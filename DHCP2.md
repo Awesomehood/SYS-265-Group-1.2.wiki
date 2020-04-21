@@ -36,7 +36,22 @@
      * `systemctl restart sssd`
 
 ***
+# DHCP Configuration
 
+### On DHCP1
+* Run the command sudo yum install dhcp
+* Edit the new config file --> vi /etc/dhcp/dhcpd.conf
+* Here is what [DHCP1](https://imgur.com/a/3Ek7Qyx) should look like 
+* To start dhcp, enter systemctl start dhcpd 
+* enter the command systemctl enable dhcpd to enable it at start
+* enter firewall-cmd --add-service=dhcp --permanent
+* firewall-cmd --reload
+* firewall-cmd --list-all
+### On W1
+* Edit the IPv4 settings to obtain an IP address automatically and obtain a DNS server address automatically
+* open PowerShell --> Enter ipconfig /release
+* Enter ipconfig /renew
+***
 # Ansible Configuration - Node
 * Login as the newly created named sudo-user "final", but do not elevate to sudo
 * Use the command sudo vi /etc/sudoers.d/sys265 and enter the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/sudoers.d.ansible)
