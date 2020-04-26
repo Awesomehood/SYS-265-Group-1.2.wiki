@@ -75,7 +75,7 @@
 13. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
      2. **Test:**
-     3. **Expected Results:**
+     3. **Expected Results:** 
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Pass
 14. Hayley Froio
