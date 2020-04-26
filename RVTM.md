@@ -76,6 +76,9 @@
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
      2. **Test:**
      3. **Expected Results:** 
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/32)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/31)
+          3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/30)
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Pass
 14. Hayley Froio
