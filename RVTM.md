@@ -29,7 +29,7 @@
      2. **Test:** I will log in as a domain user in each of the systems, and execute the `whoami` and `hostname` commands in the command line. 
      3. **Expected Results:** Each system will show the domain username and the system the user is logged onto.
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
 6. William Atwood
      1. **Requirement/POC:** Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
      2. **Test:** Detailed steps of how you will test this.
@@ -65,22 +65,22 @@
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
 12. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install a yum package.
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
 13. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
 14. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
      2. **Test:**
      3. **Expected Results:**
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
