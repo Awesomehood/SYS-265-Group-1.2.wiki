@@ -2,7 +2,7 @@
 ## SYS265 Group 1.2 Final Project
 1. Hayley Froio
      1. **Requirement/POC:** Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
-     2. **Test:** I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the IP address of the powered off domain controller. 
+     2. **Test:** I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the hostname of the powered off domain controller. 
      3. **Expected Results:** Each system will show the domain username, the system the user is logged onto, and the ping will fail.
      4. **Actual Results:** What actually happened?
           1. [Part 1]()
@@ -19,10 +19,9 @@
      1. **Requirement/POC:** MGMT2 will be an Ansible controller system that can control your entire domain ), with the exception of Windows workstations. You should be able to run interactive commands against all these systems.
      2. **Test:** Detailed steps of how you will test this; ansible windows -i inventory.txt -m win_ping --ask-pass ; ansible linux -m ping -i inventory.txt
      3. **Expected Results:** What a passing test should look like
-          1. [Part 1]()
-          2. [Part 2]()
-          3. [Part 3]()
-     4. **Actual Results:** What actually happened?
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/18)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/19)
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/1i0E8BtQOiHZozzOlo_JR5W630ebLPEXp/view?usp=sharing)
      5. **Pass/Fail:** Pass
 4. Hayley Froio
      1. **Requirement/POC:** Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook.
@@ -40,7 +39,7 @@
           1. [Part 1]()
           2. [Part 2]()
           3. [Part 3]()
-     4. **Actual Results:** What actually happened?
+     4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 6. William Atwood
      1. **Requirement/POC:** Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
@@ -76,18 +75,18 @@
      1. **Requirement/POC:** Use Ansible to install an apt-package.
      2. **Test:**
      3. **Expected Results:**
-          1. [Part 1]()
-          2. [Part 2]()
-          3. [Part 3]()
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/22)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/21)
+          3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/20)
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Pass
 12. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install a yum package.
      2. **Test:**
      3. **Expected Results:**
-          1. [Part 1]()
-          2. [Part 2]()
-          3. [Part 3]()
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/23)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/24)
+          3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/25)
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Pass
 13. Hayley Froio
