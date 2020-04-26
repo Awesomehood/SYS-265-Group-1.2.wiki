@@ -89,7 +89,7 @@ python -c 'import crypt; print crypt.crypt("redhat@1234567", "$1$joe$")'
 ansible-playbook linux_users.yml -i inventory.txt
 
 windows_users.yml
-https://docs.ansible.com/ansible/latest/modules/win_user_module.html#win-user-module
+https://docs.ansible.com/ansible/latest/modules/win_domain_user_module.html#win-domain-user-module
 
 yum install
 apt-get
