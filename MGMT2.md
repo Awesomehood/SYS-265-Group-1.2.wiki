@@ -82,12 +82,15 @@ linux_users.yml
 https://www.linuxsysadmins.com/ansible-playbook-to-create-users-and-groups/
 https://viewsby.wordpress.com/2014/11/14/ansible-create-user-with-password-in-ubuntulinux/ -->password
 https://docs.ansible.com/ansible/latest/modules/user_module.html
+https://linuxhint.com/list_users_centos_7/
+https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-a-centos-7-server
+https://www.cyberciti.biz/faq/where-are-the-passwords-of-the-users-located-in-linux/
+python -c 'import crypt; print crypt.crypt("redhat@1234567", "$1$joe$")'
+ansible-playbook linux_users.yml -i inventory.txt
 
 windows_users.yml
 https://docs.ansible.com/ansible/latest/modules/win_user_module.html#win-user-module
 
-firewall:
-https://docs.netgate.com/pfsense/en/latest/book/openvpn/configuring-users.html
 
 
 https://docs.ansible.com/ansible/latest/modules/yum_module.html
