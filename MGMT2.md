@@ -91,7 +91,5 @@ ansible-playbook linux_users.yml -i inventory.txt
 windows_users.yml
 https://docs.ansible.com/ansible/latest/modules/win_user_module.html#win-user-module
 
-
-
-https://docs.ansible.com/ansible/latest/modules/yum_module.html
-https://docs.ansible.com/ansible/latest/modules/apt_module.html
+yum install
+apt-get
