@@ -4,10 +4,10 @@
      1. **Requirement/POC:** Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
      2. **Test:** I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the hostname of the powered off domain controller. 
      3. **Expected Results:** Each system will show the domain username, the system the user is logged onto, and the ping will fail.
-     4. **Actual Results:** What actually happened?
           1. [Part 1]()
           2. [Part 2]()
           3. [Part 3]()
+     4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 2. William Atwood
      1. **Requirement/POC:** DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
@@ -30,7 +30,7 @@
           1. [Part 1]()
           2. [Part 2]()
           3. [Part 3]()
-     4. **Actual Results:** What actually happened?
+     4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 5. Hayley Froio
      1. **Requirement/POC:** MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all windows systems to the domain and at least one of your Linux systems.
@@ -78,7 +78,7 @@
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/22)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/21)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/20)
-     4. **Actual Results:** What actually happened?
+     4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 12. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install a yum package.
@@ -87,7 +87,7 @@
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/23)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/24)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/25)
-     4. **Actual Results:** What actually happened?
+     4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 13. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
@@ -96,7 +96,7 @@
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/32)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/31)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/30)
-     4. **Actual Results:** What actually happened?
+     4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 14. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
@@ -106,5 +106,5 @@
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/27)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/28)
           4. [Part 4](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/29)
-     4. **Actual Results:** What actually happened?
+     4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
