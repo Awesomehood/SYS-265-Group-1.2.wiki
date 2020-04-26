@@ -22,5 +22,3 @@
 
 * [[Video demos links]]
 * [[RVTM]]
-
-It is an excellent idea for the other team member to run the test to ensure the validity of the test procedure.
