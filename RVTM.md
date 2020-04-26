@@ -25,20 +25,25 @@
      5. **Pass/Fail:** Pass
 4. Hayley Froio
      1. **Requirement/POC:** Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook.
-     2. **Test:** Detailed steps of how you will test this.
-     3. **Expected Results:** What a passing test should look like
-          1. [Part 1]()
-          2. [Part 2]()
-          3. [Part 3]()
+     2. **Test:** Through MGMT2, I will execute an Apache playbook with the command **FINISH**
+     3. **Expected Results:** The browser will display the default Apache webpage when I navigate to http://util-final.final.local
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/15)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/14)
+          3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/13)
      4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 5. Hayley Froio
      1. **Requirement/POC:** MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all windows systems to the domain and at least one of your Linux systems.
      2. **Test:** I will log in as a domain user in each of the systems, and execute the `whoami` and `hostname` commands in the command line. 
      3. **Expected Results:** Each system will show the domain username and the system the user is logged onto.
-          1. [Part 1]()
-          2. [Part 2]()
-          3. [Part 3]()
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/12)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/11)
+          3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/10)
+          4. [Part 4](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/9)
+          5. [Part 5](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/8)
+          6. [Part 6](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/7)
+          7. [Part 7](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/6)
+          8. [Part 8](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/5)
      4. **Actual Results:** See [video]()
      5. **Pass/Fail:** Pass
 6. William Atwood
