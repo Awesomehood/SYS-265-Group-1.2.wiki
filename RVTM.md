@@ -103,8 +103,9 @@
      1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
      2. **Test:**
      3. **Expected Results:**
-          1. [Part 1]()
-          2. [Part 2]()
-          3. [Part 3]()
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/26)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/27)
+          3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/28)
+          4. [Part 4](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/29)
      4. **Actual Results:** What actually happened?
      5. **Pass/Fail:** Pass
