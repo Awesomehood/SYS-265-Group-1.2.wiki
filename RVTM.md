@@ -5,7 +5,7 @@
      2. **Test:** I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the IP address of the powered off domain controller. 
      3. **Expected Results:** Each system will show the domain username, the system the user is logged onto, and the ping will fail.
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
 2. William Atwood
      1. **Requirement/POC:** DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
      2. **Test:** I will turn off DHCP1 and run ipconfig/release and /renew 
@@ -17,13 +17,13 @@
      2. **Test:** Detailed steps of how you will test this; ansible windows -i inventory.txt -m win_ping --ask-pass ; ansible linux -m ping -i inventory.txt
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
 4. Hayley Froio
      1. **Requirement/POC:** Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook.
      2. **Test:** Detailed steps of how you will test this.
      3. **Expected Results:** What a passing test should look like
      4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     5. **Pass/Fail:** Pass
 5. Hayley Froio
      1. **Requirement/POC:** MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all windows systems to the domain and at least one of your Linux systems.
      2. **Test:** I will log in as a domain user in each of the systems, and execute the `whoami` and `hostname` commands in the command line. 
