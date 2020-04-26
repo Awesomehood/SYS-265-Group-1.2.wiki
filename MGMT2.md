@@ -85,7 +85,8 @@ https://docs.ansible.com/ansible/latest/modules/user_module.html
 https://linuxhint.com/list_users_centos_7/
 https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-a-centos-7-server
 https://www.cyberciti.biz/faq/where-are-the-passwords-of-the-users-located-in-linux/
-python -c 'import crypt; print crypt.crypt("redhat@1234567", "$1$joe$")'
+sudo apt install whois
+mkpasswd -m sha-512
 ansible-playbook linux_users.yml -i inventory.txt
 
 windows_users.yml
