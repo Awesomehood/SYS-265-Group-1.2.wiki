@@ -65,7 +65,7 @@ In ansible1, enter the following commands to fulfill prerequisites:
      reload firewall config: firewall-cmd --reload
      systemctl start httpd
 In controller, create a playbook called apache.yml within the roles directory with the code from here(https://github.com/hfroio6/Tech_Journal/blob/master/apache.yml)
-Execute the playbook with the command ansible-playbook -i inventory.txt roles.apache.yml
+Execute the playbook with the command ansible-playbook -i inventory.txt roles/apache.yml
 In a web browser, go to http://util-final.final.local to see if the installation is successful
 
 ***
