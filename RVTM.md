@@ -30,7 +30,7 @@
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/15)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/14)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/13)
-     4. **Actual Results:** See [video]()
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/17Ttqr66ZQdcYzVhRtwUZMqwRhG170wpj/view?usp=sharing)
      5. **Pass/Fail:** Pass
 5. Hayley Froio
      1. **Requirement/POC:** MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all windows systems to the domain and at least one of your Linux systems.
@@ -83,7 +83,7 @@
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/22)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/21)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/20)
-     4. **Actual Results:** See [video]()
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/17Ttqr66ZQdcYzVhRtwUZMqwRhG170wpj/view?usp=sharing)
      5. **Pass/Fail:** Pass
 12. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install a yum package.
@@ -92,7 +92,7 @@
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/23)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/24)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/25)
-     4. **Actual Results:** See [video]()
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/17Ttqr66ZQdcYzVhRtwUZMqwRhG170wpj/view?usp=sharing)
      5. **Pass/Fail:** Pass
 13. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
@@ -101,7 +101,7 @@
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/32)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/31)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/30)
-     4. **Actual Results:** See [video]()
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/17Ttqr66ZQdcYzVhRtwUZMqwRhG170wpj/view?usp=sharing)
      5. **Pass/Fail:** Pass
 14. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
@@ -111,5 +111,5 @@
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/27)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/28)
           4. [Part 4](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/29)
-     4. **Actual Results:** See [video]()
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/17Ttqr66ZQdcYzVhRtwUZMqwRhG170wpj/view?usp=sharing)
      5. **Pass/Fail:** Pass
