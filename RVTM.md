@@ -78,7 +78,7 @@
      5. **Pass/Fail:** Did Expected == Actual?
 11. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install an apt-package.
-     2. **Test:** I will execute the playbook with the command `ansible-playbook -i inventory.txt roles/apt_example.yml`. Then, once successful
+     2. **Test:** I will execute the playbook with the command `ansible-playbook -i inventory.txt roles/apt_example.yml`. Afterwards, I will attempt to install both of the programs included in it on docker-final with the commands `sudo apt install apache2` and `sudo apt install mariadb-server`.
      3. **Expected Results:** The playbook will install successfully and the attempted manual installations will return that the programs have already been installed.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/22)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/21)
@@ -87,7 +87,7 @@
      5. **Pass/Fail:** Pass
 12. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install a yum package.
-     2. **Test:**
+     2. **Test:** I will execute the playbook with the command `ansible-playbook -i inventory.txt roles/yum_example.yml`. Afterwards, I will attempt to install both of the programs included in it on dhcp1-final with the commands `sudo yum install httpd` and `sudo yum install mariadb-server`.
      3. **Expected Results:** The playbook will install successfully and the attempted manual installations will return that the programs have already been installed.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/23)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/24)
@@ -97,7 +97,7 @@
 13. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
      2. **Test:**
-     3. **Expected Results:** The playbook will be successful.
+     3. **Expected Results:** The playbook will be successful and the new user Joe can login with a password on DHCP1.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/32)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/31)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/30)
@@ -106,7 +106,7 @@
 14. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
      2. **Test:**
-     3. **Expected Results:** The playbook will be successful.
+     3. **Expected Results:** The playbook will be successful and the new user Joe can login to any system within the final.local domain.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/26)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/27)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/28)
