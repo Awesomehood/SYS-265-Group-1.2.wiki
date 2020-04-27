@@ -25,8 +25,8 @@
      5. **Pass/Fail:** Pass
 4. Hayley Froio
      1. **Requirement/POC:** Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook.
-     2. **Test:** Through MGMT2, I will execute an Apache playbook with the command **FINISH**
-     3. **Expected Results:** The browser will display the default Apache webpage when I navigate to http://util-final.final.local
+     2. **Test:** I will execute an Apache playbook with the command `ansible-playbook -i inventory.txt roles/apache.yml`.
+     3. **Expected Results:** The browser will display the default Apache webpage when I navigate to http://util-final.final.local.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/15)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/14)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/13)
