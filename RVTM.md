@@ -4,9 +4,9 @@
      1. **Requirement/POC:** Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
      2. **Test:** I will log in to each of these systems when either DC1 is powered off as a domain user. In the command prompt, I will execute the commands `whoami`, `hostname`, and then ping the hostname of the powered off domain controller. 
      3. **Expected Results:** Each system will show the domain username, the system the user is logged onto, and the ping will fail.
-          1. [Part 1]()
-          2. [Part 2]()
-          3. [Part 3]()
+          1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/35)
+          2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/34)
+          3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/33)
      4. **Actual Results:** See [video](https://drive.google.com/file/d/1sWuiGwDW0xdGqlqykdVh2D1ta6vYwApV/view?usp=sharing)
      5. **Pass/Fail:** Pass
 2. William Atwood
