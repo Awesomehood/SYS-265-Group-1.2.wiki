@@ -7,7 +7,7 @@
           1. [Part 1]()
           2. [Part 2]()
           3. [Part 3]()
-     4. **Actual Results:** See [video]()
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/1sWuiGwDW0xdGqlqykdVh2D1ta6vYwApV/view?usp=sharing)
      5. **Pass/Fail:** Pass
 2. William Atwood
      1. **Requirement/POC:** DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
@@ -44,7 +44,7 @@
           6. [Part 6](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/7)
           7. [Part 7](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/6)
           8. [Part 8](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/5)
-     4. **Actual Results:** See [video]()
+     4. **Actual Results:** See [video](https://drive.google.com/file/d/1sWuiGwDW0xdGqlqykdVh2D1ta6vYwApV/view?usp=sharing)
      5. **Pass/Fail:** Pass
 6. William Atwood
      1. **Requirement/POC:** Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
