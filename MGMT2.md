@@ -48,38 +48,41 @@
      * `mkdir -p ansible/roles`
      * `cd ansible/`
      * `vi inventory.txt`
-            * Enter the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/inventory1.txt)
+          * Enter the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/inventory1.txt)
 * Once all systems have been configured, confirm basic Ansible connectivity with the following commands: 
      * For Linux: `ansible linux -m ping -i inventory.txt`
      * For Windows: `ansible windows -i inventory.txt -m win_ping --ask-pass`
-     * For OpenBSD: `ansible openbsd -m ping -i inventory.txt`
 
 ***
+### For the following instructions, you will want to use the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/inventory2.txt) to replace any previous code you may have had in inventory.txt. In additon to this, it is assumed that all of these commands are being made in the Ansible directory.
 
-# Apache Playbook Installation - Linux
-* Add util-final to the apache role in inventory.txt
-     * [Example](https://github.com/hfroio6/Tech_Journal/blob/master/inventory3.txt)
-In the Ansible directory, enter the command ansible-galaxy install geerlingguy.apache -p roles/
-In ansible1, enter the following commands to fulfill prerequisites:
-     firewall-cmd --permanent --add-port=80/tcp
-     reload firewall config: firewall-cmd --reload
-     systemctl start httpd
-In controller, create a playbook called apache.yml within the roles directory with the code from here(https://github.com/hfroio6/Tech_Journal/blob/master/apache.yml)
-Execute the playbook with the command ansible-playbook -i inventory.txt roles/apache.yml
-In a web browser, go to http://util-final.final.local to see if the installation is successful
+# Apache Ansible Installation - Linux
+* `ansible-galaxy install geerlingguy.apache -p /roles`
+* `vi roles/apache.yml` 
+     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/apache.yml)
+* `ansible-playbook -i inventory.txt roles/apache.yml`
+* In a web browser, go to http://util-final.final.local to see if the installation was successful
 
-***
-### For the following instructions, you will want to use the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/inventory2.txt) to replace any previous code you may have had in inventory.txt
 # Adding Users - Linux
-linux_users.yml
-sudo apt install whois
-mkpasswd -m sha-512
-ansible-playbook linux_users.yml -i inventory.txt
+* `sudo apt install whois`
+* `mkpasswd -m sha-512`
+     * When prompted, enter the password you would like to encrypt
+* `vi roles/linux_users.yml`
+     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/linux_users.yml)
+     * For the password entry, insert the output from the `mkpasswd` command (ex. `$xyaidsdew.`)
+* `ansible-playbook linux_users.yml -i inventory.txt`
 
 # Adding Domain Users - Windows
-windows_users.yml
-https://docs.ansible.com/ansible/latest/modules/win_domain_user_module.html#win-domain-user-module
+* `vi windows_users.yml`
+     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/windows_users.yml)
+* `ansible-playbook windows_users.yml -i inventory.txt --ask-pass`
 
 # Yum Installation with Ansible
+* `vi yum_example.yml`
+     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/yum_example.yml)
+* `ansible-playbook yum_example.yml -i inventory.txt`
 
 # Apt Package Installation with Ansible
+* `vi apt_example.yml`
+     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/apt_example.yml)
+* `ansible-playbook apt_example.yml -i inventory.txt`
