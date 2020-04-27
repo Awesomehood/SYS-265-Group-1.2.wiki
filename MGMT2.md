@@ -59,7 +59,7 @@
 # Apache Ansible Installation - Linux
 * `ansible-galaxy install geerlingguy.apache -p /roles`
 * `vi roles/apache.yml` 
-     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/apache.yml)
+     * Insert code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/apache.yml)
 * `ansible-playbook -i inventory.txt roles/apache.yml`
 * In a web browser, go to http://util-final.final.local to see if the installation was successful
 
@@ -68,21 +68,21 @@
 * `mkpasswd -m sha-512`
      * When prompted, enter the password you would like to encrypt
 * `vi roles/linux_users.yml`
-     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/linux_users.yml)
+     * Insert code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/linux_users.yml)
      * For the password entry, insert the output from the `mkpasswd` command (ex. `$xyaidsdew.`)
 * `ansible-playbook linux_users.yml -i inventory.txt`
 
 # Adding Domain Users - Windows
 * `vi windows_users.yml`
-     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/windows_users.yml)
+     * Insert code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/windows_users.yml)
 * `ansible-playbook windows_users.yml -i inventory.txt --ask-pass`
 
 # Yum Installation with Ansible
 * `vi yum_example.yml`
-     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/yum_example.yml)
+     * Insert code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/yum_example.yml)
 * `ansible-playbook yum_example.yml -i inventory.txt`
 
 # Apt Package Installation with Ansible
 * `vi apt_example.yml`
-     * Insert code from here(https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/apt_example.yml)
+     * Insert code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/apt_example.yml)
 * `ansible-playbook apt_example.yml -i inventory.txt`
