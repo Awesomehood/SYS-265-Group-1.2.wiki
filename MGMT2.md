@@ -69,28 +69,17 @@ Execute the playbook with the command ansible-playbook -i inventory.txt roles/ap
 In a web browser, go to http://util-final.final.local to see if the installation is successful
 
 ***
-
-# Playbook Installation - Windows
-    Create a playbook called windows_software.yml within the roles directory with the code fromhere
-        If you would like this to uninstall these programs instead, change the state to absent
-    Execute the playbook with the command ansible-playbook -i inventory.txt roles/windows_playbook.yml --ask-pass
-        You can check to see the installed packages on a Windows system with the command C:\ProgramData\chocolatey\bin\choco.exe list --local-only
-
-
-Adding users
+### For the following instructions, you will want to use the code from [here](https://github.com/Awesomehood/SYS-265-Group-1.2/blob/master/inventory2.txt) to replace any previous code you may have had in inventory.txt
+# Adding Users - Linux
 linux_users.yml
-https://www.linuxsysadmins.com/ansible-playbook-to-create-users-and-groups/
-https://viewsby.wordpress.com/2014/11/14/ansible-create-user-with-password-in-ubuntulinux/ -->password
-https://docs.ansible.com/ansible/latest/modules/user_module.html
-https://linuxhint.com/list_users_centos_7/
-https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-a-centos-7-server
-https://www.cyberciti.biz/faq/where-are-the-passwords-of-the-users-located-in-linux/
 sudo apt install whois
 mkpasswd -m sha-512
 ansible-playbook linux_users.yml -i inventory.txt
 
+# Adding Domain Users - Windows
 windows_users.yml
 https://docs.ansible.com/ansible/latest/modules/win_domain_user_module.html#win-domain-user-module
 
-yum install
-apt-get
+# Yum Installation with Ansible
+
+# Apt Package Installation with Ansible
