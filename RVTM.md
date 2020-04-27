@@ -18,7 +18,7 @@
 3. Hayley Froio
      1. **Requirement/POC:** MGMT2 will be an Ansible controller system that can control your entire domain ), with the exception of Windows workstations. You should be able to run interactive commands against all these systems.
      2. **Test:** I will ping all Windows machines through Ansible with the command `ansible windows -i inventory.txt -m win_ping --ask-pass`, and then ping all Linux machines through Ansible with the command `ansible linux -m ping -i inventory.txt`.
-     3. **Expected Results:** All pings should be properly sent and received.
+     3. **Expected Results:** All pings will be properly sent and received, giving a SUCCESS notification.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/18)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/19)
      4. **Actual Results:** See [video](https://drive.google.com/file/d/1i0E8BtQOiHZozzOlo_JR5W630ebLPEXp/view?usp=sharing)
