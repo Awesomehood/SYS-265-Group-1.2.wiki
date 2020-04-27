@@ -96,7 +96,7 @@
      5. **Pass/Fail:** Pass
 13. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
-     2. **Test:**
+     2. **Test:** I will execute the playbook with the command `ansible-playbook -i inventory.txt roles/linux_user.yml`. Afterwards, I will attempt to login as the new user on dhcp1-final with the password and use the command `cat /etc/shadow` to view the new user entry.
      3. **Expected Results:** The playbook will be successful and the new user Joe can login with a password on DHCP1.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/32)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/31)
@@ -105,7 +105,7 @@
      5. **Pass/Fail:** Pass
 14. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
-     2. **Test:**
+     2. **Test:** I will execute the playbook with the command `ansible-playbook -i inventory.txt roles/windows_user.yml --ask-pass`. Afterwards, I will attempt to login as the new user on any system within the final.local domain.
      3. **Expected Results:** The playbook will be successful and the new user Joe can login to any system within the final.local domain.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/26)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/27)
