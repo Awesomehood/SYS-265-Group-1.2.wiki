@@ -25,7 +25,7 @@
      5. **Pass/Fail:** Pass
 4. Hayley Froio
      1. **Requirement/POC:** Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util using an Ansible playbook.
-     2. **Test:** I will execute an Apache playbook with the command `ansible-playbook -i inventory.txt roles/apache.yml`.
+     2. **Test:** I will execute an Apache playbook with the command `ansible-playbook -i inventory.txt roles/apache.yml`, and view the installation in a browser at http://util-final.final.local.
      3. **Expected Results:** The browser will display the default Apache webpage when I navigate to http://util-final.final.local.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/15)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/14)
@@ -78,8 +78,8 @@
      5. **Pass/Fail:** Did Expected == Actual?
 11. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install an apt-package.
-     2. **Test:**
-     3. **Expected Results:**
+     2. **Test:** I will execute the playbook with the command `ansible-playbook -i inventory.txt roles/apt_example.yml`. Then, once successful
+     3. **Expected Results:** The playbook will install successfully and the attempted manual installations will return that the programs have already been installed.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/22)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/21)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/20)
@@ -88,7 +88,7 @@
 12. Hayley Froio
      1. **Requirement/POC:** Use Ansible to install a yum package.
      2. **Test:**
-     3. **Expected Results:**
+     3. **Expected Results:** The playbook will install successfully and the attempted manual installations will return that the programs have already been installed.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/23)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/24)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/25)
@@ -97,7 +97,7 @@
 13. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Linux local user can be an SSH user or one with a password.
      2. **Test:**
-     3. **Expected Results:** 
+     3. **Expected Results:** The playbook will be successful.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/32)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/31)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/30)
@@ -106,7 +106,7 @@
 14. Hayley Froio
      1. **Requirement/POC:** Use Ansible to add a new Windows domain user.
      2. **Test:**
-     3. **Expected Results:**
+     3. **Expected Results:** The playbook will be successful.
           1. [Part 1](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/26)
           2. [Part 2](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/27)
           3. [Part 3](https://github.com/Awesomehood/SYS-265-Group-1.2/issues/28)
