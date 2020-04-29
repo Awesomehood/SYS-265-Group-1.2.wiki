@@ -39,7 +39,7 @@ open powershell
      * Input "172.16.1.12", select "Next", and select "Finish"
 
 ***
-#Domain Wallpapers
+# Domain Wallpapers
 * Create a File Share where you will host the wallpaper so that everyone on the domain can access it and put your wallpaper image you want in it
 * Open Group Policy Management
 * Create a new Group Policy Object named something relevant like "Wallpapers"
