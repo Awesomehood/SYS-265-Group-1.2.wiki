@@ -48,16 +48,16 @@
      5. **Pass/Fail:** Pass
 6. William Atwood
      1. **Requirement/POC:** Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
-     2. **Test:** Detailed steps of how you will test this.
-     3. **Expected Results:** What a passing test should look like
-     4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     2. **Test:** I will log in as user Deployer which was added to the AD security Group linux-admins
+     3. **Expected Results:** There will be a successful log in and elevation to root
+     4. **Actual Results:** I logged in as deployer and then put sudo -i in there and it worked
+     5. **Pass/Fail:** Pass 
 7. William Atwood 
      1. **Requirement/POC:** Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
-     2. **Test:** Detailed steps of how you will test this.
-     3. **Expected Results:** What a passing test should look like
-     4. **Actual Results:** What actually happened?
-     5. **Pass/Fail:** Did Expected == Actual?
+     2. **Test:** I will show the result of the application Redmine running on docker by going to the web console it is hosting on http://docker-final:8080 and that docker is installed and running
+     3. **Expected Results:** We should have no problem connecting and browesing around the web console and docker should be shown to be working and installed
+     4. **Actual Results:** We had no problem connecting and browseing around thew web console and docker was indeed running and installed
+     5. **Pass/Fail:** Pass 
 8. William Atwood
      1. **Requirement/POC:** Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
      2. **Test:** Detailed steps of how you will test this.
