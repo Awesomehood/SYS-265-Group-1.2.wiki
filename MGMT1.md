@@ -39,7 +39,18 @@ open powershell
      * Input "172.16.1.12", select "Next", and select "Finish"
 
 ***
-
+#Domain Wallpapers
+* Create a File Share where you will host the wallpaper so that everyone on the domain can access it and put your wallpaper image you want in it
+* Open Group Policy Management
+* Create a new Group Policy Object named something relevant like "Wallpapers"
+* Edit the new Group Policy Object
+* “User Configuration” -> “Policies” -> “Administrative Templates” -> “Desktop” -> “Desktop” -> “Desktop Wallpaper”
+* Click Enable
+* Wallpaper Name = File path of the image you put in the file share
+* In command prompt or powershell, `gpupdate /force` on all the accounts
+* sign out of all accounts, and then sign back on
+* The Wallpaper should now be the one put in the file share
+***
 # Ansible Configuration - Node
 * Login as Administrator on the final.local domain
 * Open PowerShell as an Administrator and make sure you are in the Administrator's user directory
